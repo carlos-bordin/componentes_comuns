@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<title>Page Title</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+	</head>
+	<body>
+		<header>
+			<h1>HTML e CSS: Componentes Comuns</h1>
+		</header>
+
+		<main>
+			<section class="container-componente">
+				<h2 class="titulo-componente">Botões</h2>
+				<p class="descricao-componente">Botões comums, podemos criar variações bem interessantes de design.</p>
+				<article class="exemplo-componente">
+					<button class="btn">botão comum</button>
+					<button class="btn btn-vermelho">botão vermelhasso</button>
+					<br /><br />
+					<div class="grupo-botoes">
+						<button type="button" class="btn btn-azul">primeiro</button>
+						<button type="button" class="btn btn-azul">segundo</button>
+						<button type="button" class="btn btn-azul">terceiro</button>
+					</div>
+				</article>
+			</section>
+			<section class="container-componente">
+				<h2 class="titulo-componente">Dropdown</h2>
+				<p class="descricao-componente">
+					Um <em>dropdown</em> é tipo um menu suspenso, que aparece por cima dos outros elementos, e geralmente possui conteúdo em forma de lista
+				</p>
+				<article class="exemplo-componente">
+					<div class="dropdown">
+						<button type="button" class="btn">Passe o mouse em cima de mim!</button>
+						<div class="conteudo-dropdown">
+							<p>oi!</p>
+							<p>eu sou um dropdown</p>
+							<p>e tudo isso aqui é feito sem JS nenhum.</p>
+						</div>
+					</div>
+					<div class="dropdown">
+						<button type="button" class="btn">Em mim também</button>
+						<div class="conteudo-dropdown">
+							<p>posso ter muitos links...</p>
+							<ul>
+								<li><a href="#">coisa 1</a></li>
+								<li><a href="#">coisa 2</a></li>
+								<li><a href="#">coisa 3</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="dropdown drop-lado">
+						<button type="button" class="btn">E oque mais?</button>
+						<div class="conteudo-dropdown">
+							<p>dá pra fazer umas coisa bem legal, inclusive<br />um dropdown que cai... PROS LADOS!!</p>
+							<br />
+							<p><strong>Cores</strong></p>
+							<button type="button" class="btn btn-vermelho">Vermelho</button>
+							<button type="button" class="btn btn-verde">Verde</button>
+							<button type="button" class="btn btn-azul">Azul</button>
+							<br />
+							<br />
+							<p><strong>Tamanhos</strong></p>
+							<p><a href="#">32-36</a></p>
+							<p><a href="#">36-40</a></p>
+							<p><a href="#">41-44</a></p>
+						</div>
+					</div>
+				</article>
+			</section>
+			<section class="container-componente">
+				<h2 class="titulo-componente">Modal</h2>
+				<p>
+					Um <em>modal</em> é uma caixa/elemento que aparece sobre o conteúdo da página<br />Diferente de dropdowns, modals vão precisar de um pouco
+					de JS, e um tratamento especial dos elementos utilizando o atributos como <code>id</code> ou <code>data</code>.<br />fora isso, é super
+					simples de fazer um modal.
+				</p>
+				<article class="exemplo-componente">
+					<button type="button" class="btn btn-verde" data-funcao="alternador-de-modal" data-target="modal-exemplo-01">Mostrar modal 1</button>
+					<div id="modal-exemplo-01" data-funcao="modal" class="modal">
+						<div class="conteudo-modal">
+							<button type="button" class="btn">eae</button>
+						</div>
+					</div>
+				</article>
+			</section>
+		</main>
+
+		<!-- JS próprio -->
+		<script src="main.js"></script>
+	</body>
+</html>
